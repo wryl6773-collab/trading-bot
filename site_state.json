@@ -1,10 +1,10 @@
 {
  "start_cash": 550.0,
  "market_open": false,
- "next_open": "יום שלישי 15/12 ב-16:30",
- "now": "12:34:30",
+ "next_open": "יום רביעי 16/12 ב-16:30",
+ "now": "08:20:25",
  "live_time": "17:38:00 03/12",
- "last_processed": "2026-12-14",
+ "last_processed": "2026-12-15",
  "message": "הושלמו בדיעבד 1 ימי מסחר שהוחמצו.",
  "busy": false,
  "strategies": [
@@ -4439,6 +4439,35 @@
  ],
  "daily": [
   {
+   "date": "2026-12-15",
+   "values": {
+    "moving_average": 482.75,
+    "momentum": 468.74,
+    "mean_reversion": 532.06,
+    "rsi": 570.06,
+    "macd": 546.68,
+    "breakout": 537.81,
+    "trailing_stop": 540.59,
+    "volume": 563.54,
+    "dca": 531.98,
+    "buy_and_hold": 492.33,
+    "free_style": 480.29
+   },
+   "change": {
+    "moving_average": 0.0,
+    "momentum": -0.2,
+    "mean_reversion": 0.0,
+    "rsi": 0.0,
+    "macd": 0.0,
+    "breakout": 15.3,
+    "trailing_stop": 0.0,
+    "volume": 0.5,
+    "dca": 0.0,
+    "buy_and_hold": 0.0,
+    "free_style": 0.0
+   }
+  },
+  {
    "date": "2026-12-14",
    "values": {
     "moving_average": 482.75,
@@ -4698,37 +4727,8 @@
     "buy_and_hold": -0.28,
     "free_style": 1.14
    }
-  },
-  {
-   "date": "2026-11-30",
-   "values": {
-    "moving_average": 510.74,
-    "momentum": 486.08,
-    "mean_reversion": 524.83,
-    "rsi": 593.99,
-    "macd": 576.87,
-    "breakout": 542.48,
-    "trailing_stop": 553.61,
-    "volume": 574.25,
-    "dca": 549.47,
-    "buy_and_hold": 522.29,
-    "free_style": 475.76
-   },
-   "change": {
-    "moving_average": -4.23,
-    "momentum": 11.16,
-    "mean_reversion": 13.46,
-    "rsi": -8.39,
-    "macd": 5.14,
-    "breakout": -3.88,
-    "trailing_stop": -1.99,
-    "volume": -0.38,
-    "dca": -1.01,
-    "buy_and_hold": 1.1,
-    "free_style": -1.93
-   }
   }
  ],
- "updated_at": "2026-12-15 12:34",
- "updated_iso": "2026-12-15T12:34:30+02:00"
+ "updated_at": "2026-12-16 08:20",
+ "updated_iso": "2026-12-16T08:20:25+02:00"
 }
