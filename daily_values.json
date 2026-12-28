@@ -674,5 +674,18 @@
     "dca": 550.25,
     "buy_and_hold": 521.35,
     "free_style": 491.5
+  },
+  "2026-12-28": {
+    "moving_average": 506.02,
+    "momentum": 483.34,
+    "mean_reversion": 540.97,
+    "rsi": 582.77,
+    "macd": 582.38,
+    "breakout": 560.34,
+    "trailing_stop": 539.83,
+    "volume": 555.65,
+    "dca": 549.69,
+    "buy_and_hold": 519.99,
+    "free_style": 491.22
   }
 }
